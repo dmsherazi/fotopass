@@ -32,7 +32,7 @@ Purchases go through Google Play, which handles the payment; Fotopass never sees
 
 ### The GitHub version
 
-The version on GitHub has no ads, no purchases and no internet permission, so nothing at all is sent from it.
+The version on GitHub has no ads and no purchases. It goes online for one thing: to look on github.com for a newer version and, if you tap Update, to download it. That request carries what any web request carries, such as your IP address, and nothing about you or your photos. It looks at most twice a day, and you can turn this off in Settings, Updates. ML Kit's usage reports are taken out of this version, so they are never sent.
 
 ### Camera and notifications
 
@@ -81,7 +81,7 @@ Fotopass پاسپورٹ، ویزا اور شناختی کارڈ کی تصویر�
 
 ### گِٹ ہب والا ورژن
 
-GitHub والے ورژن میں نہ اشتہار ہیں، نہ خریداری، اور نہ انٹرنیٹ کی اجازت، اس لیے اس سے کچھ بھی نہیں بھیجا جاتا۔
+GitHub والے ورژن میں نہ اشتہار ہیں نہ خریداری۔ یہ صرف ایک کام کے لیے انٹرنیٹ استعمال کرتا ہے: github.com پر نیا ورژن دیکھنے کے لیے اور، اگر آپ اپ ڈیٹ دبائیں، اسے ڈاؤن لوڈ کرنے کے لیے۔ اس درخواست میں وہی ہوتا ہے جو ہر ویب درخواست میں ہوتا ہے، جیسے آپ کا IP پتہ، اور آپ یا آپ کی تصویروں کے بارے میں کچھ نہیں۔ یہ دن میں زیادہ سے زیادہ دو بار دیکھتا ہے، اور آپ اسے سیٹنگز، اپ ڈیٹ میں بند کر سکتے ہیں۔ ML Kit کی استعمال کی رپورٹیں اس ورژن سے نکال دی گئی ہیں، اس لیے وہ کبھی نہیں بھیجی جاتیں۔
 
 ### کیمرہ اور اطلاعات
 
@@ -132,7 +132,7 @@ Fotopass بڑوں کے لیے بنایا گیا ہے۔ والدین یا سرپ�
 
 ### نسخة GitHub
 
-النسخة على GitHub بلا إعلانات ولا مشتريات ولا إذن بالإنترنت، فلا يُرسل منها أي شيء.
+لا يحتوي إصدار GitHub على إعلانات أو مشتريات. يتصل بالإنترنت لأمر واحد فقط: البحث على github.com عن إصدار أحدث، وتنزيله إذا ضغطت تحديث. يحمل هذا الطلب ما يحمله أي طلب ويب، مثل عنوان IP، ولا شيء عنك أو عن صورك. يبحث مرتين يوميًا على الأكثر، ويمكنك إيقاف ذلك من الإعدادات، التحديثات. أُزيلت تقارير استخدام ML Kit من هذا الإصدار، فلا تُرسل أبدًا.
 
 ### الكاميرا والإشعارات
 
@@ -183,7 +183,7 @@ Fotopass د پاسپورټ، ویزې او پېژندپاڼې انځورونه،
 
 ### د GitHub نسخه
 
-د GitHub په نسخه کې نه اعلانونه شته، نه پېرودنې، او نه د انټرنېټ اجازه، نو له هغې هېڅ نه لېږل کېږي.
+د GitHub نسخه اعلانونه او پېرودنې نه لري. دا یوازې د یو کار لپاره انټرنټ کاروي: په github.com کې د نوې نسخې کتل او، که تازه کول ووهئ، د هغې ښکته کول. په دې غوښتنه کې هغه څه وي چې په هره ویب غوښتنه کې وي، لکه ستاسو IP پته، او ستاسو یا ستاسو د انځورونو په اړه هېڅ نه. دا په ورځ کې تر دوه ځله ګوري، او تاسو یې په تنظیماتو، تازه کول کې بندولی شئ. د ML Kit د کارونې راپورونه له دې نسخې ایستل شوي، نو هېڅکله نه لېږل کېږي.
 
 ### کمره او خبرتیاوې
 

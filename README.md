@@ -36,7 +36,7 @@
 
 ## Private
 
-Your photos are not uploaded: the face and background finders run on the phone, and this GitHub version has no internet permission at all. No account. Read the [privacy policy](PRIVACY.md).
+Your photos are not uploaded: the face and background finders run on the phone. This GitHub version goes online only to look for a newer version on github.com, which you can turn off in Settings. No account. Read the [privacy policy](PRIVACY.md).
 
 ## Install
 
