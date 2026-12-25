@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens.png" alt="Fotopass screens: home, adjust, check, print sheet">
+  <img src="assets/screens.png" alt="Fotopass screens: home, check, save with the measured file, print sheet, saved">
 </p>
 
 ## How it works
